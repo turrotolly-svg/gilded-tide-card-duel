@@ -54,3 +54,5 @@ tides explosive instead of grindy.
 ## License
 
 MIT — see `LICENSE`.
+
+Entry for [Make the best card game on make.fun](https://make.fun/bounty/best-card-game-20261218-0000).
